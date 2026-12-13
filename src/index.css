@@ -1,21 +1,7 @@
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f8f9fa;
-  color: #1f2937;
-}
-
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
-
-button {
-  cursor: pointer;
-}
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/navbar.css';
+@import './styles/find-notes.css';
+@import './styles/upload-notes.css';
+@import './styles/view-notes.css';
+@import './styles/request-notes.css';

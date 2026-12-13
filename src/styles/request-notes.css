@@ -1,0 +1,75 @@
+.request-page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.request-hero {
+  background: var(--color-amber);
+  color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-md);
+}
+
+.request-hero h1 {
+  margin: 0 0 8px;
+  color: var(--color-white);
+}
+
+.request-hero p {
+  margin: 0;
+  color: #fff4e8;
+  max-width: 56ch;
+}
+
+.request-hero .page-kicker {
+  color: #fde7c7;
+}
+
+.request-form {
+  background: var(--color-white);
+  border: 1px solid #f0d3b0;
+  border-top: 5px solid var(--color-amber);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 22px;
+  display: grid;
+  gap: 14px;
+}
+
+.privacy-note {
+  background: var(--color-amber-soft);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  color: var(--color-amber-dark);
+  margin: 0;
+}
+
+.request-list {
+  margin-top: 20px;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  padding: 18px;
+}
+
+.request-list h2 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.request-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .request-hero,
+  .request-form {
+    padding: 18px 16px;
+  }
+}
